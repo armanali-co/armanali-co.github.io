@@ -1,7 +1,7 @@
 # Arman Ali, Google Ads Expert
 
-Static site served by GitHub Pages from the `site/` folder.
+Live at https://armanali-co.github.io. GitHub Pages serves this repo's root as-is (no Jekyll, see `.nojekyll`).
 
-- `site/` is the live website (plain HTML, CSS and images). Every push to `main` publishes it.
+- Root HTML folders (`services/`, `results/`, `projects/` ...) are the live pages. Case screenshots are in `assets/img/cases/`.
 - `tools/design/` holds the Claude Design boards the pages were built from.
-- `tools/build.js` turns those boards into `site/`. Case screenshots live in `site/assets/img/cases/`.
+- `tools/build.js` rebuilds the pages from those boards into `site-build/`; copy the output to the root to publish.
